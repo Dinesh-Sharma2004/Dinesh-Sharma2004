@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T11:36:41Z",
+  "generated_at": "2026-12-19T10:59:10Z",
   "user": {
     "login": "Dinesh-Sharma2004",
     "name": "Dinesh Sharma",
     "url": "https://github.com/Dinesh-Sharma2004",
     "avatar": "https://avatars.githubusercontent.com/u/153713000?v=4",
-    "public_repos": 41,
+    "public_repos": 42,
     "followers": 1,
     "created_at": "2023-12-13T07:23:53Z",
     "years_on_github": 3.0
@@ -25,6 +25,30 @@
     ]
   },
   "repos": [
+    {
+      "name": "GremlinCrew",
+      "url": "https://github.com/Dinesh-Sharma2004/GremlinCrew",
+      "homepage": null,
+      "description": "Gremlin Crew asks Tirion for a concrete test against a surviving Stryker mutation. Five roles run on Future AGI Omega. The morning brief records the original expression, the mutation, the proposed test and the evidence for or against sending it for review.",
+      "primary_language": "JavaScript",
+      "languages": {
+        "JavaScript": 354237,
+        "CSS": 53771,
+        "HTML": 3321
+      },
+      "vendored": false,
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-12-18T16:17:10Z",
+      "pushed_at": "2026-12-19T07:40:47Z",
+      "days_since_push": 0,
+      "file_count": 87,
+      "tech": [
+        "GitHub Actions"
+      ],
+      "push_events_30d": 0
+    },
     {
       "name": "Lead_Enrichment_Agent",
       "url": "https://github.com/Dinesh-Sharma2004/Lead_Enrichment_Agent",
@@ -54,7 +78,7 @@
       ],
       "created_at": "2026-09-15T14:03:12Z",
       "pushed_at": "2026-12-15T07:50:33Z",
-      "days_since_push": 3,
+      "days_since_push": 4,
       "file_count": 60,
       "tech": [
         "Groq",
@@ -70,7 +94,7 @@
         "pytest",
         "unittest"
       ],
-      "push_events_30d": 5
+      "push_events_30d": 4
     },
     {
       "name": "Dinesh-Sharma",
@@ -131,7 +155,7 @@
       ],
       "created_at": "2026-11-01T16:09:21Z",
       "pushed_at": "2026-11-01T17:32:39Z",
-      "days_since_push": 46,
+      "days_since_push": 47,
       "file_count": 10,
       "tech": [
         "pandas",
@@ -155,7 +179,7 @@
       "topics": [],
       "created_at": "2026-10-28T12:19:45Z",
       "pushed_at": "2026-10-28T12:19:51Z",
-      "days_since_push": 50,
+      "days_since_push": 51,
       "file_count": 11,
       "tech": [],
       "push_events_30d": 0
@@ -175,7 +199,7 @@
       "topics": [],
       "created_at": "2026-10-27T08:34:12Z",
       "pushed_at": "2026-10-28T05:39:13Z",
-      "days_since_push": 51,
+      "days_since_push": 52,
       "file_count": 7,
       "tech": [],
       "push_events_30d": 0
@@ -251,7 +275,7 @@
       "topics": [],
       "created_at": "2026-10-20T14:53:52Z",
       "pushed_at": "2026-10-20T14:54:59Z",
-      "days_since_push": 58,
+      "days_since_push": 59,
       "file_count": 106,
       "tech": [
         "NumPy",
@@ -284,7 +308,7 @@
       ],
       "created_at": "2026-10-02T20:55:47Z",
       "pushed_at": "2026-10-05T10:19:00Z",
-      "days_since_push": 74,
+      "days_since_push": 75,
       "file_count": 90,
       "tech": [
         "LangChain",
@@ -325,7 +349,7 @@
       ],
       "created_at": "2026-09-20T16:02:24Z",
       "pushed_at": "2026-09-20T18:30:34Z",
-      "days_since_push": 88,
+      "days_since_push": 89,
       "file_count": 49,
       "tech": [
         "React",
@@ -349,7 +373,7 @@
       "topics": [],
       "created_at": "2026-09-14T05:36:14Z",
       "pushed_at": "2026-09-14T13:26:09Z",
-      "days_since_push": 94,
+      "days_since_push": 95,
       "file_count": 60,
       "tech": [
         "FAISS",
@@ -387,7 +411,7 @@
       "topics": [],
       "created_at": "2025-10-19T03:56:36Z",
       "pushed_at": "2026-09-01T07:03:38Z",
-      "days_since_push": 108,
+      "days_since_push": 109,
       "file_count": 17,
       "tech": [
         "scikit-learn",
@@ -430,7 +454,7 @@
       ],
       "created_at": "2026-07-27T13:55:06Z",
       "pushed_at": "2026-08-12T07:50:44Z",
-      "days_since_push": 128,
+      "days_since_push": 129,
       "file_count": 37,
       "tech": [
         "APScheduler",
@@ -461,7 +485,7 @@
       "topics": [],
       "created_at": "2026-02-14T17:33:48Z",
       "pushed_at": "2026-08-11T12:44:38Z",
-      "days_since_push": 128,
+      "days_since_push": 129,
       "file_count": 88,
       "tech": [
         "LangChain",
@@ -510,7 +534,7 @@
       "topics": [],
       "created_at": "2026-07-22T04:31:24Z",
       "pushed_at": "2026-07-22T08:30:53Z",
-      "days_since_push": 149,
+      "days_since_push": 150,
       "file_count": 77,
       "tech": [
         "scikit-learn",
@@ -553,7 +577,7 @@
       "topics": [],
       "created_at": "2026-07-02T14:33:09Z",
       "pushed_at": "2026-07-02T16:21:54Z",
-      "days_since_push": 168,
+      "days_since_push": 169,
       "file_count": 35,
       "tech": [
         "FastAPI",
@@ -579,7 +603,7 @@
       "topics": [],
       "created_at": "2026-05-24T16:58:24Z",
       "pushed_at": "2026-06-29T12:27:36Z",
-      "days_since_push": 171,
+      "days_since_push": 172,
       "file_count": 28,
       "tech": [
         "Express",
@@ -605,7 +629,7 @@
       "topics": [],
       "created_at": "2026-06-20T06:16:00Z",
       "pushed_at": "2026-06-20T09:20:02Z",
-      "days_since_push": 181,
+      "days_since_push": 182,
       "file_count": 40,
       "tech": [
         "OpenRouter",
@@ -632,7 +656,7 @@
       "topics": [],
       "created_at": "2026-05-09T05:15:42Z",
       "pushed_at": "2026-05-09T06:34:38Z",
-      "days_since_push": 223,
+      "days_since_push": 224,
       "file_count": 13,
       "tech": [
         "Flask"
@@ -660,7 +684,7 @@
       "topics": [],
       "created_at": "2026-05-07T13:52:43Z",
       "pushed_at": "2026-05-07T16:22:08Z",
-      "days_since_push": 224,
+      "days_since_push": 225,
       "file_count": 266,
       "tech": [
         "Express",
@@ -692,7 +716,7 @@
       "topics": [],
       "created_at": "2026-05-05T04:54:21Z",
       "pushed_at": "2026-05-06T03:59:07Z",
-      "days_since_push": 226,
+      "days_since_push": 227,
       "file_count": 17,
       "tech": [
         "scikit-learn",
@@ -717,7 +741,7 @@
       "topics": [],
       "created_at": "2026-05-02T13:02:41Z",
       "pushed_at": "2026-05-03T07:18:32Z",
-      "days_since_push": 229,
+      "days_since_push": 230,
       "file_count": 26,
       "tech": [
         "FastAPI",
@@ -747,7 +771,7 @@
       "topics": [],
       "created_at": "2026-03-28T19:49:50Z",
       "pushed_at": "2026-03-29T12:17:27Z",
-      "days_since_push": 263,
+      "days_since_push": 264,
       "file_count": 190,
       "tech": [
         "FAISS",
@@ -793,7 +817,7 @@
       "topics": [],
       "created_at": "2025-11-16T08:03:01Z",
       "pushed_at": "2026-02-07T09:03:12Z",
-      "days_since_push": 314,
+      "days_since_push": 315,
       "file_count": 26,
       "tech": [
         "FastAPI",
@@ -820,7 +844,7 @@
       "topics": [],
       "created_at": "2025-12-23T18:21:16Z",
       "pushed_at": "2026-01-23T09:46:42Z",
-      "days_since_push": 329,
+      "days_since_push": 330,
       "file_count": 6,
       "tech": [],
       "push_events_30d": 0
@@ -861,7 +885,7 @@
       ],
       "created_at": "2025-12-13T10:27:12Z",
       "pushed_at": "2025-12-13T10:29:00Z",
-      "days_since_push": 370,
+      "days_since_push": 371,
       "file_count": 41,
       "tech": [
         "Flask",
@@ -904,7 +928,7 @@
       ],
       "created_at": "2025-09-21T06:38:56Z",
       "pushed_at": "2025-11-10T04:29:02Z",
-      "days_since_push": 403,
+      "days_since_push": 404,
       "file_count": 15,
       "tech": [],
       "push_events_30d": 0
@@ -926,7 +950,7 @@
       "topics": [],
       "created_at": "2025-10-20T05:36:16Z",
       "pushed_at": "2025-10-20T06:32:35Z",
-      "days_since_push": 424,
+      "days_since_push": 425,
       "file_count": 19,
       "tech": [
         "React",
@@ -961,7 +985,7 @@
       ],
       "created_at": "2025-05-29T03:23:08Z",
       "pushed_at": "2025-07-01T08:53:54Z",
-      "days_since_push": 535,
+      "days_since_push": 536,
       "file_count": 7,
       "tech": [
         "Gradio"
@@ -973,37 +997,37 @@
     {
       "name": "Python",
       "bytes": 3133593,
-      "pct": 54.7
+      "pct": 51.0
     },
     {
       "name": "TypeScript",
       "bytes": 1312064,
-      "pct": 22.9
+      "pct": 21.4
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 699175,
-      "pct": 12.2
+      "pct": 11.4
     },
     {
       "name": "JavaScript",
-      "bytes": 323525,
-      "pct": 5.6
+      "bytes": 677762,
+      "pct": 11.0
     },
     {
       "name": "CSS",
-      "bytes": 157665,
-      "pct": 2.8
+      "bytes": 211436,
+      "pct": 3.4
     },
     {
       "name": "Java",
       "bytes": 31911,
-      "pct": 0.6
+      "pct": 0.5
     },
     {
       "name": "HTML",
-      "bytes": 18647,
-      "pct": 0.3
+      "bytes": 21968,
+      "pct": 0.4
     },
     {
       "name": "Batchfile",
@@ -1037,6 +1061,85 @@
     "reason": "repos with committed dependency directories are excluded because their byte counts measure vendored code, not authored code"
   },
   "tech_by_category": {
+    "Infrastructure": [
+      {
+        "name": "Docker",
+        "repo_count": 5,
+        "repos": [
+          "ET_Hack",
+          "FactLens",
+          "Intelli-credit",
+          "KYC_Face_Verifier",
+          "TripCaspian"
+        ]
+      },
+      {
+        "name": "Vercel",
+        "repo_count": 4,
+        "repos": [
+          "Dinesh-Sharma",
+          "Lead_Enrichment_Agent",
+          "TripCaspian",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "Docker Compose",
+        "repo_count": 3,
+        "repos": [
+          "ET_Hack",
+          "Intelli-credit",
+          "KYC_Face_Verifier"
+        ]
+      },
+      {
+        "name": "GitHub Actions",
+        "repo_count": 3,
+        "repos": [
+          "ET_Hack",
+          "GremlinCrew",
+          "KYC_Face_Verifier"
+        ]
+      },
+      {
+        "name": "Render",
+        "repo_count": 3,
+        "repos": [
+          "FactLens",
+          "KYC_Face_Verifier",
+          "Magic-Pin-AI"
+        ]
+      },
+      {
+        "name": "Prometheus",
+        "repo_count": 2,
+        "repos": [
+          "ET_Hack",
+          "KYC_Face_Verifier"
+        ]
+      },
+      {
+        "name": "Fly.io",
+        "repo_count": 1,
+        "repos": [
+          "KYC_Face_Verifier"
+        ]
+      },
+      {
+        "name": "Gunicorn",
+        "repo_count": 1,
+        "repos": [
+          "Trading-bot"
+        ]
+      },
+      {
+        "name": "Nginx",
+        "repo_count": 1,
+        "repos": [
+          "FactLens"
+        ]
+      }
+    ],
     "AI / ML": [
       {
         "name": "pandas",
@@ -1397,84 +1500,6 @@
         ]
       }
     ],
-    "Infrastructure": [
-      {
-        "name": "Docker",
-        "repo_count": 5,
-        "repos": [
-          "ET_Hack",
-          "FactLens",
-          "Intelli-credit",
-          "KYC_Face_Verifier",
-          "TripCaspian"
-        ]
-      },
-      {
-        "name": "Vercel",
-        "repo_count": 4,
-        "repos": [
-          "Dinesh-Sharma",
-          "Lead_Enrichment_Agent",
-          "TripCaspian",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "Docker Compose",
-        "repo_count": 3,
-        "repos": [
-          "ET_Hack",
-          "Intelli-credit",
-          "KYC_Face_Verifier"
-        ]
-      },
-      {
-        "name": "Render",
-        "repo_count": 3,
-        "repos": [
-          "FactLens",
-          "KYC_Face_Verifier",
-          "Magic-Pin-AI"
-        ]
-      },
-      {
-        "name": "GitHub Actions",
-        "repo_count": 2,
-        "repos": [
-          "ET_Hack",
-          "KYC_Face_Verifier"
-        ]
-      },
-      {
-        "name": "Prometheus",
-        "repo_count": 2,
-        "repos": [
-          "ET_Hack",
-          "KYC_Face_Verifier"
-        ]
-      },
-      {
-        "name": "Fly.io",
-        "repo_count": 1,
-        "repos": [
-          "KYC_Face_Verifier"
-        ]
-      },
-      {
-        "name": "Gunicorn",
-        "repo_count": 1,
-        "repos": [
-          "Trading-bot"
-        ]
-      },
-      {
-        "name": "Nginx",
-        "repo_count": 1,
-        "repos": [
-          "FactLens"
-        ]
-      }
-    ],
     "Testing & Tooling": [
       {
         "name": "pytest",
@@ -1575,36 +1600,49 @@
       {
         "name": "Python",
         "repo_count": 24,
-        "pct": 54.7
+        "pct": 51.0
       },
       {
         "name": "TypeScript",
         "repo_count": 7,
-        "pct": 22.9
+        "pct": 21.4
       },
       {
         "name": "Jupyter Notebook",
         "repo_count": 3,
-        "pct": 12.2
+        "pct": 11.4
       },
       {
         "name": "JavaScript",
-        "repo_count": 12,
-        "pct": 5.6
+        "repo_count": 13,
+        "pct": 11.0
       },
       {
         "name": "CSS",
-        "repo_count": 14,
-        "pct": 2.8
+        "repo_count": 15,
+        "pct": 3.4
       },
       {
         "name": "Java",
         "repo_count": 1,
-        "pct": 0.6
+        "pct": 0.5
       }
     ]
   },
   "currently_building": [
+    {
+      "repo": "GremlinCrew",
+      "url": "https://github.com/Dinesh-Sharma2004/GremlinCrew",
+      "homepage": null,
+      "description": "Gremlin Crew asks Tirion for a concrete test against a surviving Stryker mutation. Five roles run on Future AGI Omega. The morning brief records the original expression, the mutation, the proposed test and the evidence for or against sending it for review",
+      "tech": [
+        "GitHub Actions"
+      ],
+      "primary_language": "JavaScript",
+      "status": "Exploring",
+      "days_since_push": 0,
+      "push_events": 0
+    },
     {
       "repo": "Lead_Enrichment_Agent",
       "url": "https://github.com/Dinesh-Sharma2004/Lead_Enrichment_Agent",
@@ -1618,8 +1656,8 @@
       ],
       "primary_language": "Python",
       "status": "Active",
-      "days_since_push": 3,
-      "push_events": 5
+      "days_since_push": 4,
+      "push_events": 4
     },
     {
       "repo": "Dinesh-Sharma",
@@ -1635,21 +1673,6 @@
       "primary_language": "TypeScript",
       "status": "Active",
       "days_since_push": 19,
-      "push_events": 0
-    },
-    {
-      "repo": "SAFL",
-      "url": "https://github.com/Dinesh-Sharma2004/SAFL",
-      "homepage": "https://india-ai-policy-intelligence.streamlit.app/",
-      "description": "An end-to-end AI Policy Intelligence platform that tracks, collects, screens, and visualizes AI-related government policies, initiatives, deployments, partnerships, and investments across Indian states",
-      "tech": [
-        "pandas",
-        "Streamlit",
-        "BeautifulSoup"
-      ],
-      "primary_language": "Jupyter Notebook",
-      "status": "Exploring",
-      "days_since_push": 46,
       "push_events": 0
     }
   ],
@@ -1700,7 +1723,7 @@
       "homepage": null,
       "stars": 0,
       "pushed_at": "2026-07-22T08:30:53Z",
-      "days_since_push": 149,
+      "days_since_push": 150,
       "primary_language": "Python",
       "file_count": 77
     },
@@ -1751,7 +1774,7 @@
       "homepage": "https://frontend-production-321d.up.railway.app/",
       "stars": 0,
       "pushed_at": "2026-08-11T12:44:38Z",
-      "days_since_push": 128,
+      "days_since_push": 129,
       "primary_language": "Python",
       "file_count": 88
     },
@@ -1782,7 +1805,7 @@
       "homepage": "https://trip-caspian.vercel.app",
       "stars": 0,
       "pushed_at": "2026-08-12T07:50:44Z",
-      "days_since_push": 128,
+      "days_since_push": 129,
       "primary_language": "Python",
       "file_count": 37
     },
@@ -1810,7 +1833,7 @@
       "homepage": null,
       "stars": 0,
       "pushed_at": "2026-06-20T09:20:02Z",
-      "days_since_push": 181,
+      "days_since_push": 182,
       "primary_language": "Python",
       "file_count": 40
     },
@@ -1842,7 +1865,7 @@
       "homepage": null,
       "stars": 1,
       "pushed_at": "2025-12-13T10:29:00Z",
-      "days_since_push": 370,
+      "days_since_push": 371,
       "primary_language": "Python",
       "file_count": 41
     }
@@ -2013,14 +2036,13 @@
   ],
   "activity": {
     "contributions": {
-      "total": 333,
-      "commits": 294,
+      "total": 360,
+      "commits": 320,
       "pull_requests": 5,
       "issues": 0,
-      "repositories_created": 34,
+      "repositories_created": 35,
       "weeks": [
         [
-          0,
           0
         ],
         [
@@ -2488,14 +2510,15 @@
           5,
           1,
           0,
-          0
+          1,
+          26
         ]
       ],
       "window_days": 365
     },
-    "tracked_repos": 28,
-    "public_repos": 41,
-    "active_repos_30d": 2,
+    "tracked_repos": 29,
+    "public_repos": 42,
+    "active_repos_30d": 3,
     "languages_detected": 6,
     "technologies_detected": 53,
     "recent_pushes": [
@@ -2514,20 +2537,16 @@
       {
         "repo": "Lead_Enrichment_Agent",
         "at": "2026-11-17T18:22:00Z"
-      },
-      {
-        "repo": "Lead_Enrichment_Agent",
-        "at": "2026-11-17T18:57:45Z"
       }
     ],
     "event_window": {
       "from": "2026-11-17",
       "to": "2026-12-17",
-      "push_events": 5
+      "push_events": 4
     },
     "last_push": {
-      "repo": "Lead_Enrichment_Agent",
-      "at": "2026-12-15"
+      "repo": "GremlinCrew",
+      "at": "2026-12-19"
     }
   }
 }
