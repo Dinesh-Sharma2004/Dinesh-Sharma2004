@@ -71,7 +71,7 @@
     <circle class="halo" cx="42.0" cy="80" r="4" fill="#3fb950" style="animation-delay:0.0s"/>
     <circle class="pulse" cx="42.0" cy="80" r="3.2" fill="#3fb950" style="animation-delay:0.0s"/>
     <text class="m b" x="54.0" y="84" font-size="9.5" fill="#3fb950" letter-spacing="1.5">ACTIVE</text>
-    <text class="m fg3" x="315.3" y="84" font-size="9.5" text-anchor="end">1d ago</text>
+    <text class="m fg3" x="315.3" y="84" font-size="9.5" text-anchor="end">today</text>
     <text class="b" x="40.0" y="112" font-size="16" fill="#e6edf3">GremlinCrew</text>
     <text x="40.0" y="134" font-size="10.5" fill="#9198a1">Gremlin Crew asks Tirion for a concrete test</text>
     <text x="40.0" y="149" font-size="10.5" fill="#9198a1">against a surviving Stryker mutation. Five roles</text>
@@ -85,17 +85,16 @@
     <circle class="halo" cx="367.3333333333333" cy="80" r="4" fill="#3fb950" style="animation-delay:0.35s"/>
     <circle class="pulse" cx="367.3333333333333" cy="80" r="3.2" fill="#3fb950" style="animation-delay:0.35s"/>
     <text class="m b" x="379.3" y="84" font-size="9.5" fill="#3fb950" letter-spacing="1.5">ACTIVE</text>
-    <text class="m fg3" x="640.7" y="84" font-size="9.5" text-anchor="end">7d ago</text>
-    <text class="b" x="365.3" y="112" font-size="16" fill="#e6edf3">Lead_Enrichment_Agent</text>
-    <text x="365.3" y="134" font-size="10.5" fill="#9198a1">Production-ready Autonomous Lead Enrichment</text>
-    <text x="365.3" y="149" font-size="10.5" fill="#9198a1">Agent in Python using Playwright headless</text>
-    <text x="365.3" y="164" font-size="10.5" fill="#9198a1">browsing, Groq LLMs, BeautifulSoup HTML</text>
-    <rect x="365.3" y="174.0" width="35.6" height="17" rx="4" fill="none" stroke="#232b36"/>
-    <text class="m fg3" x="372.3" y="186.0" font-size="9">Groq</text>
-    <rect x="406.9" y="174.0" width="46.4" height="17" rx="4" fill="none" stroke="#232b36"/>
-    <text class="m fg3" x="413.9" y="186.0" font-size="9">pandas</text>
-    <rect x="459.3" y="174.0" width="51.8" height="17" rx="4" fill="none" stroke="#232b36"/>
-    <text class="m fg3" x="466.3" y="186.0" font-size="9">FastAPI</text>
+    <text class="m fg3" x="640.7" y="84" font-size="9.5" text-anchor="end">5d ago</text>
+    <text class="b" x="365.3" y="112" font-size="16" fill="#e6edf3">Medical_chatbot</text>
+    <text x="365.3" y="134" font-size="10.5" fill="#9198a1">PDF-grounded RAG service with off-path ingestion</text>
+    <text x="365.3" y="149" font-size="10.5" fill="#9198a1">workers</text>
+    <rect x="365.3" y="174.0" width="68.0" height="17" rx="4" fill="none" stroke="#232b36"/>
+    <text class="m fg3" x="372.3" y="186.0" font-size="9">OpenRouter</text>
+    <rect x="439.3" y="174.0" width="78.8" height="17" rx="4" fill="none" stroke="#232b36"/>
+    <text class="m fg3" x="446.3" y="186.0" font-size="9">Hugging Face</text>
+    <rect x="524.1" y="174.0" width="84.2" height="17" rx="4" fill="none" stroke="#232b36"/>
+    <text class="m fg3" x="531.1" y="186.0" font-size="9">Tesseract OCR</text>
   </g>
   <g class="rise" style="animation-delay:0.16s">
     <rect class="card" x="670.7" y="56" width="309.3" height="152" rx="9"/>
@@ -103,15 +102,16 @@
     <circle class="halo" cx="692.6666666666666" cy="80" r="4" fill="#3fb950" style="animation-delay:0.7s"/>
     <circle class="pulse" cx="692.6666666666666" cy="80" r="3.2" fill="#3fb950" style="animation-delay:0.7s"/>
     <text class="m b" x="704.7" y="84" font-size="9.5" fill="#3fb950" letter-spacing="1.5">ACTIVE</text>
-    <text class="m fg3" x="966.0" y="84" font-size="9.5" text-anchor="end">23d ago</text>
-    <text class="b" x="690.7" y="112" font-size="16" fill="#e6edf3">Dinesh-Sharma</text>
-    <text x="690.7" y="134" font-size="10.5" fill="#9198a1">Personal portfolio site with serverless API</text>
-    <text x="690.7" y="149" font-size="10.5" fill="#9198a1">routes</text>
-    <rect x="690.7" y="174.0" width="41.0" height="17" rx="4" fill="none" stroke="#232b36"/>
-    <text class="m fg3" x="697.7" y="186.0" font-size="9">React</text>
-    <rect x="737.7" y="174.0" width="35.6" height="17" rx="4" fill="none" stroke="#232b36"/>
-    <text class="m fg3" x="744.7" y="186.0" font-size="9">Vite</text>
-    <rect x="779.3" y="174.0" width="35.6" height="17" rx="4" fill="none" stroke="#232b36"/>
-    <text class="m fg3" x="786.3" y="186.0" font-size="9">GSAP</text>
+    <text class="m fg3" x="966.0" y="84" font-size="9.5" text-anchor="end">8d ago</text>
+    <text class="b" x="690.7" y="112" font-size="16" fill="#e6edf3">Lead_Enrichment_Agent</text>
+    <text x="690.7" y="134" font-size="10.5" fill="#9198a1">Production-ready Autonomous Lead Enrichment</text>
+    <text x="690.7" y="149" font-size="10.5" fill="#9198a1">Agent in Python using Playwright headless</text>
+    <text x="690.7" y="164" font-size="10.5" fill="#9198a1">browsing, Groq LLMs, BeautifulSoup HTML</text>
+    <rect x="690.7" y="174.0" width="35.6" height="17" rx="4" fill="none" stroke="#232b36"/>
+    <text class="m fg3" x="697.7" y="186.0" font-size="9">Groq</text>
+    <rect x="732.3" y="174.0" width="46.4" height="17" rx="4" fill="none" stroke="#232b36"/>
+    <text class="m fg3" x="739.3" y="186.0" font-size="9">pandas</text>
+    <rect x="784.7" y="174.0" width="51.8" height="17" rx="4" fill="none" stroke="#232b36"/>
+    <text class="m fg3" x="791.7" y="186.0" font-size="9">FastAPI</text>
   </g>
 </svg>

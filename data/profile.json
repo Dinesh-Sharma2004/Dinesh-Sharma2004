@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T12:57:38Z",
+  "generated_at": "2026-12-23T12:40:36Z",
   "user": {
     "login": "Dinesh-Sharma2004",
     "name": "Dinesh Sharma",
     "url": "https://github.com/Dinesh-Sharma2004",
     "avatar": "https://avatars.githubusercontent.com/u/153713000?v=4",
-    "public_repos": 43,
+    "public_repos": 45,
     "followers": 1,
     "created_at": "2023-12-13T07:23:53Z",
     "years_on_github": 3.0
@@ -41,13 +41,69 @@
       "forks": 0,
       "topics": [],
       "created_at": "2026-12-18T16:17:10Z",
-      "pushed_at": "2026-12-20T14:04:03Z",
-      "days_since_push": 1,
+      "pushed_at": "2026-12-22T18:40:23Z",
+      "days_since_push": 0,
       "file_count": 127,
       "tech": [
         "GitHub Actions"
       ],
-      "push_events_30d": 15
+      "push_events_30d": 16
+    },
+    {
+      "name": "Medical_chatbot",
+      "url": "https://github.com/Dinesh-Sharma2004/Medical_chatbot",
+      "homepage": null,
+      "description": "Medibot turns medical textbooks into a personalized AI study companion with evidence-backed answers, relevant diagrams, interactive flashcards, and adaptive quizzes.",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 659559,
+        "JavaScript": 292982,
+        "CSS": 79958,
+        "Dockerfile": 2606,
+        "HTML": 1690,
+        "Shell": 64
+      },
+      "vendored": false,
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "artificial-intelligence",
+        "docker",
+        "docker-compose",
+        "dockerfiles",
+        "embedding-models",
+        "faiss",
+        "html-css-javascript",
+        "javascript",
+        "langchain-groq",
+        "llm",
+        "python3",
+        "rag-chatbot",
+        "rag-pipeline",
+        "reactjs",
+        "vector-database",
+        "vite"
+      ],
+      "created_at": "2025-03-19T16:03:10Z",
+      "pushed_at": "2026-12-17T14:20:46Z",
+      "days_since_push": 5,
+      "file_count": 224,
+      "tech": [
+        "OpenRouter",
+        "Hugging Face",
+        "Tesseract OCR",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Docker Compose",
+        "Kubernetes",
+        "GitLab CI",
+        "Prometheus",
+        "Grafana",
+        "Nginx",
+        "unittest"
+      ],
+      "push_events_30d": 18
     },
     {
       "name": "Lead_Enrichment_Agent",
@@ -78,7 +134,7 @@
       ],
       "created_at": "2026-09-15T14:03:12Z",
       "pushed_at": "2026-12-15T07:50:33Z",
-      "days_since_push": 7,
+      "days_since_push": 8,
       "file_count": 60,
       "tech": [
         "Groq",
@@ -114,7 +170,7 @@
       "topics": [],
       "created_at": "2026-07-22T16:43:58Z",
       "pushed_at": "2026-11-29T11:34:28Z",
-      "days_since_push": 23,
+      "days_since_push": 24,
       "file_count": 98,
       "tech": [
         "React",
@@ -155,7 +211,7 @@
       ],
       "created_at": "2026-11-01T16:09:21Z",
       "pushed_at": "2026-11-01T17:32:39Z",
-      "days_since_push": 50,
+      "days_since_push": 51,
       "file_count": 10,
       "tech": [
         "pandas",
@@ -179,7 +235,7 @@
       "topics": [],
       "created_at": "2026-10-28T12:19:45Z",
       "pushed_at": "2026-10-28T12:19:51Z",
-      "days_since_push": 55,
+      "days_since_push": 56,
       "file_count": 11,
       "tech": [],
       "push_events_30d": 0
@@ -199,7 +255,7 @@
       "topics": [],
       "created_at": "2026-10-27T08:34:12Z",
       "pushed_at": "2026-10-28T05:39:13Z",
-      "days_since_push": 55,
+      "days_since_push": 56,
       "file_count": 7,
       "tech": [],
       "push_events_30d": 0
@@ -226,7 +282,7 @@
       "topics": [],
       "created_at": "2026-03-04T09:02:59Z",
       "pushed_at": "2026-10-27T11:15:04Z",
-      "days_since_push": 56,
+      "days_since_push": 57,
       "file_count": 191,
       "tech": [
         "LangChain",
@@ -275,7 +331,7 @@
       "topics": [],
       "created_at": "2026-10-20T14:53:52Z",
       "pushed_at": "2026-10-20T14:54:59Z",
-      "days_since_push": 62,
+      "days_since_push": 63,
       "file_count": 106,
       "tech": [
         "NumPy",
@@ -308,7 +364,7 @@
       ],
       "created_at": "2026-10-02T20:55:47Z",
       "pushed_at": "2026-10-05T10:19:00Z",
-      "days_since_push": 78,
+      "days_since_push": 79,
       "file_count": 90,
       "tech": [
         "LangChain",
@@ -349,7 +405,7 @@
       ],
       "created_at": "2026-09-20T16:02:24Z",
       "pushed_at": "2026-09-20T18:30:34Z",
-      "days_since_push": 92,
+      "days_since_push": 93,
       "file_count": 49,
       "tech": [
         "React",
@@ -373,7 +429,7 @@
       "topics": [],
       "created_at": "2026-09-14T05:36:14Z",
       "pushed_at": "2026-09-14T13:26:09Z",
-      "days_since_push": 98,
+      "days_since_push": 99,
       "file_count": 60,
       "tech": [
         "FAISS",
@@ -411,7 +467,7 @@
       "topics": [],
       "created_at": "2025-10-19T03:56:36Z",
       "pushed_at": "2026-09-01T07:03:38Z",
-      "days_since_push": 112,
+      "days_since_push": 113,
       "file_count": 17,
       "tech": [
         "scikit-learn",
@@ -454,7 +510,7 @@
       ],
       "created_at": "2026-07-27T13:55:06Z",
       "pushed_at": "2026-08-12T07:50:44Z",
-      "days_since_push": 132,
+      "days_since_push": 133,
       "file_count": 37,
       "tech": [
         "APScheduler",
@@ -534,7 +590,7 @@
       "topics": [],
       "created_at": "2026-07-22T04:31:24Z",
       "pushed_at": "2026-07-22T08:30:53Z",
-      "days_since_push": 153,
+      "days_since_push": 154,
       "file_count": 77,
       "tech": [
         "scikit-learn",
@@ -577,7 +633,7 @@
       "topics": [],
       "created_at": "2026-07-02T14:33:09Z",
       "pushed_at": "2026-07-02T16:21:54Z",
-      "days_since_push": 172,
+      "days_since_push": 173,
       "file_count": 35,
       "tech": [
         "FastAPI",
@@ -603,7 +659,7 @@
       "topics": [],
       "created_at": "2026-05-24T16:58:24Z",
       "pushed_at": "2026-06-29T12:27:36Z",
-      "days_since_push": 176,
+      "days_since_push": 177,
       "file_count": 28,
       "tech": [
         "Express",
@@ -629,7 +685,7 @@
       "topics": [],
       "created_at": "2026-06-20T06:16:00Z",
       "pushed_at": "2026-06-20T09:20:02Z",
-      "days_since_push": 185,
+      "days_since_push": 186,
       "file_count": 40,
       "tech": [
         "OpenRouter",
@@ -656,7 +712,7 @@
       "topics": [],
       "created_at": "2026-05-09T05:15:42Z",
       "pushed_at": "2026-05-09T06:34:38Z",
-      "days_since_push": 227,
+      "days_since_push": 228,
       "file_count": 13,
       "tech": [
         "Flask"
@@ -684,7 +740,7 @@
       "topics": [],
       "created_at": "2026-05-07T13:52:43Z",
       "pushed_at": "2026-05-07T16:22:08Z",
-      "days_since_push": 228,
+      "days_since_push": 229,
       "file_count": 266,
       "tech": [
         "Express",
@@ -716,7 +772,7 @@
       "topics": [],
       "created_at": "2026-05-05T04:54:21Z",
       "pushed_at": "2026-05-06T03:59:07Z",
-      "days_since_push": 230,
+      "days_since_push": 231,
       "file_count": 17,
       "tech": [
         "scikit-learn",
@@ -741,7 +797,7 @@
       "topics": [],
       "created_at": "2026-05-02T13:02:41Z",
       "pushed_at": "2026-05-03T07:18:32Z",
-      "days_since_push": 233,
+      "days_since_push": 234,
       "file_count": 26,
       "tech": [
         "FastAPI",
@@ -771,7 +827,7 @@
       "topics": [],
       "created_at": "2026-03-28T19:49:50Z",
       "pushed_at": "2026-03-29T12:17:27Z",
-      "days_since_push": 268,
+      "days_since_push": 269,
       "file_count": 190,
       "tech": [
         "FAISS",
@@ -817,7 +873,7 @@
       "topics": [],
       "created_at": "2025-11-16T08:03:01Z",
       "pushed_at": "2026-02-07T09:03:12Z",
-      "days_since_push": 318,
+      "days_since_push": 319,
       "file_count": 26,
       "tech": [
         "FastAPI",
@@ -844,7 +900,7 @@
       "topics": [],
       "created_at": "2025-12-23T18:21:16Z",
       "pushed_at": "2026-01-23T09:46:42Z",
-      "days_since_push": 333,
+      "days_since_push": 334,
       "file_count": 6,
       "tech": [],
       "push_events_30d": 0
@@ -885,7 +941,7 @@
       ],
       "created_at": "2025-12-13T10:27:12Z",
       "pushed_at": "2025-12-13T10:29:00Z",
-      "days_since_push": 374,
+      "days_since_push": 375,
       "file_count": 41,
       "tech": [
         "Flask",
@@ -928,7 +984,7 @@
       ],
       "created_at": "2025-09-21T06:38:56Z",
       "pushed_at": "2025-11-10T04:29:02Z",
-      "days_since_push": 407,
+      "days_since_push": 408,
       "file_count": 15,
       "tech": [],
       "push_events_30d": 0
@@ -950,7 +1006,7 @@
       "topics": [],
       "created_at": "2025-10-20T05:36:16Z",
       "pushed_at": "2025-10-20T06:32:35Z",
-      "days_since_push": 428,
+      "days_since_push": 429,
       "file_count": 19,
       "tech": [
         "React",
@@ -985,7 +1041,7 @@
       ],
       "created_at": "2025-05-29T03:23:08Z",
       "pushed_at": "2025-07-01T08:53:54Z",
-      "days_since_push": 539,
+      "days_since_push": 540,
       "file_count": 7,
       "tech": [
         "Gradio"
@@ -996,52 +1052,52 @@
   "language_share": [
     {
       "name": "Python",
-      "bytes": 3133593,
-      "pct": 49.2
+      "bytes": 3793152,
+      "pct": 51.3
     },
     {
       "name": "TypeScript",
       "bytes": 1312064,
-      "pct": 20.6
+      "pct": 17.7
     },
     {
       "name": "JavaScript",
-      "bytes": 902186,
-      "pct": 14.2
+      "bytes": 1195168,
+      "pct": 16.1
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 699175,
-      "pct": 11.0
+      "pct": 9.4
     },
     {
       "name": "CSS",
-      "bytes": 211436,
-      "pct": 3.3
+      "bytes": 291394,
+      "pct": 3.9
     },
     {
       "name": "Java",
       "bytes": 31911,
-      "pct": 0.5
+      "pct": 0.4
     },
     {
       "name": "HTML",
-      "bytes": 21993,
+      "bytes": 23683,
       "pct": 0.3
     },
     {
       "name": "Batchfile",
       "bytes": 18310,
-      "pct": 0.3
+      "pct": 0.2
     },
     {
       "name": "Shell",
-      "bytes": 17399,
-      "pct": 0.3
+      "bytes": 17463,
+      "pct": 0.2
     },
     {
       "name": "Dockerfile",
-      "bytes": 6005,
+      "bytes": 8611,
       "pct": 0.1
     },
     {
@@ -1074,6 +1130,16 @@
         ]
       },
       {
+        "name": "Docker Compose",
+        "repo_count": 4,
+        "repos": [
+          "ET_Hack",
+          "Intelli-credit",
+          "KYC_Face_Verifier",
+          "Medical_chatbot"
+        ]
+      },
+      {
         "name": "Vercel",
         "repo_count": 4,
         "repos": [
@@ -1081,15 +1147,6 @@
           "Lead_Enrichment_Agent",
           "TripCaspian",
           "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "Docker Compose",
-        "repo_count": 3,
-        "repos": [
-          "ET_Hack",
-          "Intelli-credit",
-          "KYC_Face_Verifier"
         ]
       },
       {
@@ -1102,6 +1159,15 @@
         ]
       },
       {
+        "name": "Prometheus",
+        "repo_count": 3,
+        "repos": [
+          "ET_Hack",
+          "KYC_Face_Verifier",
+          "Medical_chatbot"
+        ]
+      },
+      {
         "name": "Render",
         "repo_count": 3,
         "repos": [
@@ -1111,11 +1177,11 @@
         ]
       },
       {
-        "name": "Prometheus",
+        "name": "Nginx",
         "repo_count": 2,
         "repos": [
-          "ET_Hack",
-          "KYC_Face_Verifier"
+          "FactLens",
+          "Medical_chatbot"
         ]
       },
       {
@@ -1126,6 +1192,20 @@
         ]
       },
       {
+        "name": "GitLab CI",
+        "repo_count": 1,
+        "repos": [
+          "Medical_chatbot"
+        ]
+      },
+      {
+        "name": "Grafana",
+        "repo_count": 1,
+        "repos": [
+          "Medical_chatbot"
+        ]
+      },
+      {
         "name": "Gunicorn",
         "repo_count": 1,
         "repos": [
@@ -1133,10 +1213,10 @@
         ]
       },
       {
-        "name": "Nginx",
+        "name": "Kubernetes",
         "repo_count": 1,
         "repos": [
-          "FactLens"
+          "Medical_chatbot"
         ]
       }
     ],
@@ -1185,12 +1265,13 @@
       },
       {
         "name": "Hugging Face",
-        "repo_count": 4,
+        "repo_count": 5,
         "repos": [
           "Customer-support-agent",
           "ET_Hack",
           "FactLens",
-          "Intelli-credit"
+          "Intelli-credit",
+          "Medical_chatbot"
         ]
       },
       {
@@ -1240,6 +1321,22 @@
         ]
       },
       {
+        "name": "OpenRouter",
+        "repo_count": 2,
+        "repos": [
+          "HLE-Benchmark-Test",
+          "Medical_chatbot"
+        ]
+      },
+      {
+        "name": "Tesseract OCR",
+        "repo_count": 2,
+        "repos": [
+          "Intelli-credit",
+          "Medical_chatbot"
+        ]
+      },
+      {
         "name": "CLIP / ViT",
         "repo_count": 1,
         "repos": [
@@ -1254,24 +1351,161 @@
         ]
       },
       {
-        "name": "OpenRouter",
-        "repo_count": 1,
-        "repos": [
-          "HLE-Benchmark-Test"
-        ]
-      },
-      {
-        "name": "Tesseract OCR",
-        "repo_count": 1,
-        "repos": [
-          "Intelli-credit"
-        ]
-      },
-      {
         "name": "Whisper",
         "repo_count": 1,
         "repos": [
           "FactLens"
+        ]
+      }
+    ],
+    "Frontend": [
+      {
+        "name": "React",
+        "repo_count": 14,
+        "repos": [
+          "Apna-Fit",
+          "Assessment-Practice",
+          "Dinesh-Sharma",
+          "ET_Hack",
+          "FactLens",
+          "Gov_Connect",
+          "Intelli-credit",
+          "KYC_Face_Verifier",
+          "Lead_Enrichment_Agent",
+          "Medibot-frontend-Demo",
+          "Medical_chatbot",
+          "Taxi-Booking",
+          "Trading-bot",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "Tailwind CSS",
+        "repo_count": 11,
+        "repos": [
+          "Apna-Fit",
+          "Assessment-Practice",
+          "ET_Hack",
+          "FactLens",
+          "Intelli-credit",
+          "KYC_Face_Verifier",
+          "Lead_Enrichment_Agent",
+          "Medibot-frontend-Demo",
+          "Medical_chatbot",
+          "Trading-bot",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "Vite",
+        "repo_count": 11,
+        "repos": [
+          "Apna-Fit",
+          "Assessment-Practice",
+          "Dinesh-Sharma",
+          "ET_Hack",
+          "FactLens",
+          "Gov_Connect",
+          "KYC_Face_Verifier",
+          "Medibot-frontend-Demo",
+          "Medical_chatbot",
+          "Trading-bot",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "Framer Motion",
+        "repo_count": 3,
+        "repos": [
+          "ET_Hack",
+          "FactLens",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "Recharts",
+        "repo_count": 3,
+        "repos": [
+          "ET_Hack",
+          "Intelli-credit",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "TanStack Query",
+        "repo_count": 3,
+        "repos": [
+          "Intelli-credit",
+          "KYC_Face_Verifier",
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "GSAP",
+        "repo_count": 2,
+        "repos": [
+          "Apna-Fit",
+          "Dinesh-Sharma"
+        ]
+      },
+      {
+        "name": "Next.js",
+        "repo_count": 2,
+        "repos": [
+          "Intelli-credit",
+          "Lead_Enrichment_Agent"
+        ]
+      }
+    ],
+    "Testing & Tooling": [
+      {
+        "name": "unittest",
+        "repo_count": 8,
+        "repos": [
+          "Customer-support-agent",
+          "Gov_Connect",
+          "HLE-Benchmark-Test",
+          "KYC_Face_Verifier",
+          "Lead_Enrichment_Agent",
+          "Medibuddy-weathering-assisstant",
+          "Medical_chatbot",
+          "TripCaspian"
+        ]
+      },
+      {
+        "name": "pytest",
+        "repo_count": 7,
+        "repos": [
+          "Assessment-Practice",
+          "Customer-support-agent",
+          "Intelli-credit",
+          "Lead_Enrichment_Agent",
+          "MagicPin-challenge",
+          "Medibuddy-weathering-assisstant",
+          "TripCaspian"
+        ]
+      },
+      {
+        "name": "ESLint",
+        "repo_count": 3,
+        "repos": [
+          "Dinesh-Sharma",
+          "FactLens",
+          "Trading-bot"
+        ]
+      },
+      {
+        "name": "pnpm",
+        "repo_count": 1,
+        "repos": [
+          "UPSC-Tracker"
+        ]
+      },
+      {
+        "name": "uv",
+        "repo_count": 1,
+        "repos": [
+          "Trading-bot"
         ]
       }
     ],
@@ -1404,153 +1638,6 @@
         ]
       }
     ],
-    "Frontend": [
-      {
-        "name": "React",
-        "repo_count": 13,
-        "repos": [
-          "Apna-Fit",
-          "Assessment-Practice",
-          "Dinesh-Sharma",
-          "ET_Hack",
-          "FactLens",
-          "Gov_Connect",
-          "Intelli-credit",
-          "KYC_Face_Verifier",
-          "Lead_Enrichment_Agent",
-          "Medibot-frontend-Demo",
-          "Taxi-Booking",
-          "Trading-bot",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "Tailwind CSS",
-        "repo_count": 10,
-        "repos": [
-          "Apna-Fit",
-          "Assessment-Practice",
-          "ET_Hack",
-          "FactLens",
-          "Intelli-credit",
-          "KYC_Face_Verifier",
-          "Lead_Enrichment_Agent",
-          "Medibot-frontend-Demo",
-          "Trading-bot",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "Vite",
-        "repo_count": 10,
-        "repos": [
-          "Apna-Fit",
-          "Assessment-Practice",
-          "Dinesh-Sharma",
-          "ET_Hack",
-          "FactLens",
-          "Gov_Connect",
-          "KYC_Face_Verifier",
-          "Medibot-frontend-Demo",
-          "Trading-bot",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "Framer Motion",
-        "repo_count": 3,
-        "repos": [
-          "ET_Hack",
-          "FactLens",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "Recharts",
-        "repo_count": 3,
-        "repos": [
-          "ET_Hack",
-          "Intelli-credit",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "TanStack Query",
-        "repo_count": 3,
-        "repos": [
-          "Intelli-credit",
-          "KYC_Face_Verifier",
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "GSAP",
-        "repo_count": 2,
-        "repos": [
-          "Apna-Fit",
-          "Dinesh-Sharma"
-        ]
-      },
-      {
-        "name": "Next.js",
-        "repo_count": 2,
-        "repos": [
-          "Intelli-credit",
-          "Lead_Enrichment_Agent"
-        ]
-      }
-    ],
-    "Testing & Tooling": [
-      {
-        "name": "pytest",
-        "repo_count": 7,
-        "repos": [
-          "Assessment-Practice",
-          "Customer-support-agent",
-          "Intelli-credit",
-          "Lead_Enrichment_Agent",
-          "MagicPin-challenge",
-          "Medibuddy-weathering-assisstant",
-          "TripCaspian"
-        ]
-      },
-      {
-        "name": "unittest",
-        "repo_count": 7,
-        "repos": [
-          "Customer-support-agent",
-          "Gov_Connect",
-          "HLE-Benchmark-Test",
-          "KYC_Face_Verifier",
-          "Lead_Enrichment_Agent",
-          "Medibuddy-weathering-assisstant",
-          "TripCaspian"
-        ]
-      },
-      {
-        "name": "ESLint",
-        "repo_count": 3,
-        "repos": [
-          "Dinesh-Sharma",
-          "FactLens",
-          "Trading-bot"
-        ]
-      },
-      {
-        "name": "pnpm",
-        "repo_count": 1,
-        "repos": [
-          "UPSC-Tracker"
-        ]
-      },
-      {
-        "name": "uv",
-        "repo_count": 1,
-        "repos": [
-          "Trading-bot"
-        ]
-      }
-    ],
     "Data & Storage": [
       {
         "name": "PostgreSQL",
@@ -1599,33 +1686,28 @@
     "Languages": [
       {
         "name": "Python",
-        "repo_count": 24,
-        "pct": 49.2
+        "repo_count": 25,
+        "pct": 51.3
       },
       {
         "name": "TypeScript",
         "repo_count": 7,
-        "pct": 20.6
+        "pct": 17.7
       },
       {
         "name": "JavaScript",
-        "repo_count": 13,
-        "pct": 14.2
+        "repo_count": 14,
+        "pct": 16.1
       },
       {
         "name": "Jupyter Notebook",
         "repo_count": 3,
-        "pct": 11.0
+        "pct": 9.4
       },
       {
         "name": "CSS",
-        "repo_count": 15,
-        "pct": 3.3
-      },
-      {
-        "name": "Java",
-        "repo_count": 1,
-        "pct": 0.5
+        "repo_count": 16,
+        "pct": 3.9
       }
     ]
   },
@@ -1640,8 +1722,24 @@
       ],
       "primary_language": "JavaScript",
       "status": "Active",
-      "days_since_push": 1,
-      "push_events": 15
+      "days_since_push": 0,
+      "push_events": 16
+    },
+    {
+      "repo": "Medical_chatbot",
+      "url": "https://github.com/Dinesh-Sharma2004/Medical_chatbot",
+      "homepage": null,
+      "description": "PDF-grounded RAG service with off-path ingestion workers",
+      "tech": [
+        "OpenRouter",
+        "Hugging Face",
+        "Tesseract OCR",
+        "React"
+      ],
+      "primary_language": "Python",
+      "status": "Active",
+      "days_since_push": 5,
+      "push_events": 18
     },
     {
       "repo": "Lead_Enrichment_Agent",
@@ -1656,27 +1754,52 @@
       ],
       "primary_language": "Python",
       "status": "Active",
-      "days_since_push": 7,
+      "days_since_push": 8,
       "push_events": 3
-    },
-    {
-      "repo": "Dinesh-Sharma",
-      "url": "https://github.com/Dinesh-Sharma2004/Dinesh-Sharma",
-      "homepage": "https://personal-portfolio-puce-chi-17.vercel.app",
-      "description": "Personal portfolio site with serverless API routes",
-      "tech": [
-        "React",
-        "Vite",
-        "GSAP",
-        "Vercel"
-      ],
-      "primary_language": "TypeScript",
-      "status": "Active",
-      "days_since_push": 23,
-      "push_events": 0
     }
   ],
   "featured": [
+    {
+      "repo": "Medical_chatbot",
+      "title": "Medical Chatbot",
+      "what": "Full-stack RAG service: upload PDFs, build a FAISS index off the request path, then ask questions against them with streamed answers.",
+      "why": "Ingestion is a separate Redis/RQ worker that rebuilds the vector index outside the API request path, so uploads never block queries. Ships with Kubernetes manifests (HPA, PDB, ingress, RWX PVCs shared between API and worker), a Prometheus/Grafana stack, and a GitLab pipeline that builds images and deploys to EKS.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "FAISS",
+        "Redis / RQ",
+        "PostgreSQL",
+        "React",
+        "Vite",
+        "Docker",
+        "Kubernetes",
+        "Prometheus"
+      ],
+      "detected_tech": [
+        "OpenRouter",
+        "Hugging Face",
+        "Tesseract OCR",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Docker Compose",
+        "Kubernetes",
+        "GitLab CI",
+        "Prometheus",
+        "Grafana",
+        "Nginx",
+        "unittest"
+      ],
+      "url": "https://github.com/Dinesh-Sharma2004/Medical_chatbot",
+      "homepage": null,
+      "stars": 1,
+      "pushed_at": "2026-12-17T14:20:46Z",
+      "days_since_push": 5,
+      "primary_language": "Python",
+      "file_count": 224
+    },
     {
       "repo": "KYC_Face_Verifier",
       "title": "KYC Verification Platform",
@@ -1723,7 +1846,7 @@
       "homepage": null,
       "stars": 0,
       "pushed_at": "2026-07-22T08:30:53Z",
-      "days_since_push": 153,
+      "days_since_push": 154,
       "primary_language": "Python",
       "file_count": 77
     },
@@ -1805,7 +1928,7 @@
       "homepage": "https://trip-caspian.vercel.app",
       "stars": 0,
       "pushed_at": "2026-08-12T07:50:44Z",
-      "days_since_push": 132,
+      "days_since_push": 133,
       "primary_language": "Python",
       "file_count": 37
     },
@@ -1833,7 +1956,7 @@
       "homepage": null,
       "stars": 0,
       "pushed_at": "2026-06-20T09:20:02Z",
-      "days_since_push": 185,
+      "days_since_push": 186,
       "primary_language": "Python",
       "file_count": 40
     },
@@ -1865,7 +1988,7 @@
       "homepage": null,
       "stars": 1,
       "pushed_at": "2025-12-13T10:29:00Z",
-      "days_since_push": 374,
+      "days_since_push": 375,
       "primary_language": "Python",
       "file_count": 41
     }
@@ -1971,6 +2094,13 @@
       "year": "2025",
       "entries": [
         {
+          "date": "2025-03-19",
+          "kind": "started",
+          "repo": "Medical_chatbot",
+          "url": "https://github.com/Dinesh-Sharma2004/Medical_chatbot",
+          "weight": 2
+        },
+        {
           "date": "2025-05-29",
           "kind": "started",
           "repo": "tweeter-assistant",
@@ -1982,13 +2112,6 @@
           "kind": "started",
           "repo": "ML_Algorithm_from_scratch",
           "url": "https://github.com/Dinesh-Sharma2004/ML_Algorithm_from_scratch",
-          "weight": 1
-        },
-        {
-          "date": "2025-10-19",
-          "kind": "started",
-          "repo": "Regime-Aware-Time-Series-Forecasting-System",
-          "url": "https://github.com/Dinesh-Sharma2004/Regime-Aware-Time-Series-Forecasting-System",
           "weight": 1
         },
         {
@@ -2036,14 +2159,13 @@
   ],
   "activity": {
     "contributions": {
-      "total": 384,
-      "commits": 337,
-      "pull_requests": 11,
+      "total": 505,
+      "commits": 454,
+      "pull_requests": 15,
       "issues": 0,
       "repositories_created": 36,
       "weeks": [
         [
-          2,
           0,
           0,
           1,
@@ -2132,7 +2254,7 @@
         ],
         [
           0,
-          7,
+          13,
           0,
           2,
           0,
@@ -2159,7 +2281,7 @@
         ],
         [
           1,
-          1,
+          3,
           1,
           1,
           1,
@@ -2179,7 +2301,7 @@
           0,
           0,
           0,
-          2,
+          6,
           1,
           0,
           0
@@ -2341,7 +2463,7 @@
           2,
           3,
           1,
-          2,
+          3,
           0,
           0,
           0
@@ -2353,21 +2475,21 @@
           0,
           0,
           0,
+          2
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
           0
         ],
         [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          34,
-          1,
-          4,
+          63,
+          5,
+          6,
           0,
           0,
           11,
@@ -2486,42 +2608,47 @@
           0,
           2,
           0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
+          18,
           5,
-          1,
+          0
+        ],
+        [
+          3,
           0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          11,
+          23,
+          6,
           1,
           26
         ],
         [
           24,
           0,
-          0
+          0,
+          1
         ]
       ],
       "window_days": 365
     },
-    "tracked_repos": 29,
-    "public_repos": 43,
-    "active_repos_30d": 3,
-    "languages_detected": 6,
-    "technologies_detected": 53,
+    "tracked_repos": 30,
+    "public_repos": 45,
+    "active_repos_30d": 4,
+    "languages_detected": 5,
+    "technologies_detected": 56,
     "recent_pushes": [
+      {
+        "repo": "GremlinCrew",
+        "at": "2026-12-22T18:40:24Z"
+      },
       {
         "repo": "GremlinCrew",
         "at": "2026-12-20T13:35:15Z"
@@ -2565,20 +2692,16 @@
       {
         "repo": "GremlinCrew",
         "at": "2026-12-20T08:32:29Z"
-      },
-      {
-        "repo": "GremlinCrew",
-        "at": "2026-12-19T07:40:47Z"
       }
     ],
     "event_window": {
-      "from": "2026-11-22",
-      "to": "2026-12-20",
-      "push_events": 21
+      "from": "2026-12-01",
+      "to": "2026-03-23",
+      "push_events": 40
     },
     "last_push": {
       "repo": "GremlinCrew",
-      "at": "2026-12-20"
+      "at": "2026-12-22"
     }
   }
 }
