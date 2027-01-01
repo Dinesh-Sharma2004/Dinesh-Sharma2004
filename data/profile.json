@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:28:15Z",
+  "generated_at": "2027-01-01T13:56:52Z",
   "user": {
     "login": "Dinesh-Sharma2004",
     "name": "Dinesh Sharma",
@@ -8,7 +8,7 @@
     "public_repos": 46,
     "followers": 1,
     "created_at": "2023-12-13T07:23:53Z",
-    "years_on_github": 3.0
+    "years_on_github": 3.1
   },
   "identity": {
     "tagline": "Backend & AI systems engineer",
@@ -42,7 +42,7 @@
       "topics": [],
       "created_at": "2026-12-27T18:06:37Z",
       "pushed_at": "2026-12-28T15:44:42Z",
-      "days_since_push": 2,
+      "days_since_push": 3,
       "file_count": 17,
       "tech": [
         "React",
@@ -67,7 +67,7 @@
       "topics": [],
       "created_at": "2026-12-18T16:17:10Z",
       "pushed_at": "2026-12-22T18:40:23Z",
-      "days_since_push": 8,
+      "days_since_push": 9,
       "file_count": 127,
       "tech": [
         "GitHub Actions"
@@ -111,7 +111,7 @@
       ],
       "created_at": "2025-03-19T16:03:10Z",
       "pushed_at": "2026-12-17T14:20:46Z",
-      "days_since_push": 13,
+      "days_since_push": 14,
       "file_count": 224,
       "tech": [
         "OpenRouter",
@@ -159,7 +159,7 @@
       ],
       "created_at": "2026-09-15T14:03:12Z",
       "pushed_at": "2026-12-15T07:50:33Z",
-      "days_since_push": 16,
+      "days_since_push": 17,
       "file_count": 60,
       "tech": [
         "Groq",
@@ -175,7 +175,7 @@
         "pytest",
         "unittest"
       ],
-      "push_events_30d": 3
+      "push_events_30d": 2
     },
     {
       "name": "Dinesh-Sharma",
@@ -195,7 +195,7 @@
       "topics": [],
       "created_at": "2026-07-22T16:43:58Z",
       "pushed_at": "2026-11-29T11:34:28Z",
-      "days_since_push": 32,
+      "days_since_push": 33,
       "file_count": 98,
       "tech": [
         "React",
@@ -236,7 +236,7 @@
       ],
       "created_at": "2026-11-01T16:09:21Z",
       "pushed_at": "2026-11-01T17:32:39Z",
-      "days_since_push": 59,
+      "days_since_push": 60,
       "file_count": 10,
       "tech": [
         "pandas",
@@ -260,7 +260,7 @@
       "topics": [],
       "created_at": "2026-10-28T12:19:45Z",
       "pushed_at": "2026-10-28T12:19:51Z",
-      "days_since_push": 64,
+      "days_since_push": 65,
       "file_count": 11,
       "tech": [],
       "push_events_30d": 0
@@ -280,7 +280,7 @@
       "topics": [],
       "created_at": "2026-10-27T08:34:12Z",
       "pushed_at": "2026-10-28T05:39:13Z",
-      "days_since_push": 64,
+      "days_since_push": 65,
       "file_count": 7,
       "tech": [],
       "push_events_30d": 0
@@ -307,7 +307,7 @@
       "topics": [],
       "created_at": "2026-03-04T09:02:59Z",
       "pushed_at": "2026-10-27T11:15:04Z",
-      "days_since_push": 65,
+      "days_since_push": 66,
       "file_count": 191,
       "tech": [
         "LangChain",
@@ -356,7 +356,7 @@
       "topics": [],
       "created_at": "2026-10-20T14:53:52Z",
       "pushed_at": "2026-10-20T14:54:59Z",
-      "days_since_push": 71,
+      "days_since_push": 72,
       "file_count": 106,
       "tech": [
         "NumPy",
@@ -389,7 +389,7 @@
       ],
       "created_at": "2026-10-02T20:55:47Z",
       "pushed_at": "2026-10-05T10:19:00Z",
-      "days_since_push": 87,
+      "days_since_push": 88,
       "file_count": 90,
       "tech": [
         "LangChain",
@@ -430,7 +430,7 @@
       ],
       "created_at": "2026-09-20T16:02:24Z",
       "pushed_at": "2026-09-20T18:30:34Z",
-      "days_since_push": 101,
+      "days_since_push": 102,
       "file_count": 49,
       "tech": [
         "React",
@@ -454,7 +454,7 @@
       "topics": [],
       "created_at": "2026-09-14T05:36:14Z",
       "pushed_at": "2026-09-14T13:26:09Z",
-      "days_since_push": 108,
+      "days_since_push": 109,
       "file_count": 60,
       "tech": [
         "FAISS",
@@ -492,7 +492,7 @@
       "topics": [],
       "created_at": "2025-10-19T03:56:36Z",
       "pushed_at": "2026-09-01T07:03:38Z",
-      "days_since_push": 121,
+      "days_since_push": 122,
       "file_count": 17,
       "tech": [
         "scikit-learn",
@@ -535,7 +535,7 @@
       ],
       "created_at": "2026-07-27T13:55:06Z",
       "pushed_at": "2026-08-12T07:50:44Z",
-      "days_since_push": 141,
+      "days_since_push": 142,
       "file_count": 37,
       "tech": [
         "APScheduler",
@@ -566,7 +566,7 @@
       "topics": [],
       "created_at": "2026-02-14T17:33:48Z",
       "pushed_at": "2026-08-11T12:44:38Z",
-      "days_since_push": 142,
+      "days_since_push": 143,
       "file_count": 88,
       "tech": [
         "LangChain",
@@ -615,7 +615,7 @@
       "topics": [],
       "created_at": "2026-07-22T04:31:24Z",
       "pushed_at": "2026-07-22T08:30:53Z",
-      "days_since_push": 162,
+      "days_since_push": 163,
       "file_count": 77,
       "tech": [
         "scikit-learn",
@@ -658,7 +658,7 @@
       "topics": [],
       "created_at": "2026-07-02T14:33:09Z",
       "pushed_at": "2026-07-02T16:21:54Z",
-      "days_since_push": 181,
+      "days_since_push": 182,
       "file_count": 35,
       "tech": [
         "FastAPI",
@@ -684,7 +684,7 @@
       "topics": [],
       "created_at": "2026-05-24T16:58:24Z",
       "pushed_at": "2026-06-29T12:27:36Z",
-      "days_since_push": 185,
+      "days_since_push": 186,
       "file_count": 28,
       "tech": [
         "Express",
@@ -710,7 +710,7 @@
       "topics": [],
       "created_at": "2026-06-20T06:16:00Z",
       "pushed_at": "2026-06-20T09:20:02Z",
-      "days_since_push": 194,
+      "days_since_push": 195,
       "file_count": 40,
       "tech": [
         "OpenRouter",
@@ -737,7 +737,7 @@
       "topics": [],
       "created_at": "2026-05-09T05:15:42Z",
       "pushed_at": "2026-05-09T06:34:38Z",
-      "days_since_push": 236,
+      "days_since_push": 237,
       "file_count": 13,
       "tech": [
         "Flask"
@@ -765,7 +765,7 @@
       "topics": [],
       "created_at": "2026-05-07T13:52:43Z",
       "pushed_at": "2026-05-07T16:22:08Z",
-      "days_since_push": 237,
+      "days_since_push": 238,
       "file_count": 266,
       "tech": [
         "Express",
@@ -797,7 +797,7 @@
       "topics": [],
       "created_at": "2026-05-05T04:54:21Z",
       "pushed_at": "2026-05-06T03:59:07Z",
-      "days_since_push": 239,
+      "days_since_push": 240,
       "file_count": 17,
       "tech": [
         "scikit-learn",
@@ -822,7 +822,7 @@
       "topics": [],
       "created_at": "2026-05-02T13:02:41Z",
       "pushed_at": "2026-05-03T07:18:32Z",
-      "days_since_push": 242,
+      "days_since_push": 243,
       "file_count": 26,
       "tech": [
         "FastAPI",
@@ -852,7 +852,7 @@
       "topics": [],
       "created_at": "2026-03-28T19:49:50Z",
       "pushed_at": "2026-03-29T12:17:27Z",
-      "days_since_push": 277,
+      "days_since_push": 278,
       "file_count": 190,
       "tech": [
         "FAISS",
@@ -898,7 +898,7 @@
       "topics": [],
       "created_at": "2025-11-16T08:03:01Z",
       "pushed_at": "2026-02-07T09:03:12Z",
-      "days_since_push": 327,
+      "days_since_push": 328,
       "file_count": 26,
       "tech": [
         "FastAPI",
@@ -925,7 +925,7 @@
       "topics": [],
       "created_at": "2025-12-23T18:21:16Z",
       "pushed_at": "2026-01-23T09:46:42Z",
-      "days_since_push": 342,
+      "days_since_push": 343,
       "file_count": 6,
       "tech": [],
       "push_events_30d": 0
@@ -966,7 +966,7 @@
       ],
       "created_at": "2025-12-13T10:27:12Z",
       "pushed_at": "2025-12-13T10:29:00Z",
-      "days_since_push": 383,
+      "days_since_push": 384,
       "file_count": 41,
       "tech": [
         "Flask",
@@ -1009,7 +1009,7 @@
       ],
       "created_at": "2025-09-21T06:38:56Z",
       "pushed_at": "2025-11-10T04:29:02Z",
-      "days_since_push": 416,
+      "days_since_push": 417,
       "file_count": 15,
       "tech": [],
       "push_events_30d": 0
@@ -1031,7 +1031,7 @@
       "topics": [],
       "created_at": "2025-10-20T05:36:16Z",
       "pushed_at": "2025-10-20T06:32:35Z",
-      "days_since_push": 437,
+      "days_since_push": 438,
       "file_count": 19,
       "tech": [
         "React",
@@ -1066,7 +1066,7 @@
       ],
       "created_at": "2025-05-29T03:23:08Z",
       "pushed_at": "2025-07-01T08:53:54Z",
-      "days_since_push": 548,
+      "days_since_push": 549,
       "file_count": 7,
       "tech": [
         "Gradio"
@@ -1749,7 +1749,7 @@
       ],
       "primary_language": "JavaScript",
       "status": "Active",
-      "days_since_push": 8,
+      "days_since_push": 9,
       "push_events": 16
     },
     {
@@ -1765,7 +1765,7 @@
       ],
       "primary_language": "Python",
       "status": "Active",
-      "days_since_push": 13,
+      "days_since_push": 14,
       "push_events": 18
     },
     {
@@ -1781,8 +1781,8 @@
       ],
       "primary_language": "Python",
       "status": "Active",
-      "days_since_push": 16,
-      "push_events": 3
+      "days_since_push": 17,
+      "push_events": 2
     }
   ],
   "featured": [
@@ -1823,7 +1823,7 @@
       "homepage": null,
       "stars": 1,
       "pushed_at": "2026-12-17T14:20:46Z",
-      "days_since_push": 13,
+      "days_since_push": 14,
       "primary_language": "Python",
       "file_count": 224
     },
@@ -1873,7 +1873,7 @@
       "homepage": null,
       "stars": 0,
       "pushed_at": "2026-07-22T08:30:53Z",
-      "days_since_push": 162,
+      "days_since_push": 163,
       "primary_language": "Python",
       "file_count": 77
     },
@@ -1924,7 +1924,7 @@
       "homepage": "https://frontend-production-321d.up.railway.app/",
       "stars": 0,
       "pushed_at": "2026-08-11T12:44:38Z",
-      "days_since_push": 142,
+      "days_since_push": 143,
       "primary_language": "Python",
       "file_count": 88
     },
@@ -1955,7 +1955,7 @@
       "homepage": "https://trip-caspian.vercel.app",
       "stars": 0,
       "pushed_at": "2026-08-12T07:50:44Z",
-      "days_since_push": 141,
+      "days_since_push": 142,
       "primary_language": "Python",
       "file_count": 37
     },
@@ -1983,7 +1983,7 @@
       "homepage": null,
       "stars": 0,
       "pushed_at": "2026-06-20T09:20:02Z",
-      "days_since_push": 194,
+      "days_since_push": 195,
       "primary_language": "Python",
       "file_count": 40
     },
@@ -2015,7 +2015,7 @@
       "homepage": null,
       "stars": 1,
       "pushed_at": "2025-12-13T10:29:00Z",
-      "days_since_push": 383,
+      "days_since_push": 384,
       "primary_language": "Python",
       "file_count": 41
     }
@@ -2193,7 +2193,6 @@
       "repositories_created": 37,
       "weeks": [
         [
-          0,
           3,
           0
         ],
@@ -2661,6 +2660,7 @@
           5,
           0,
           0,
+          0,
           0
         ]
       ],
@@ -2722,9 +2722,9 @@
       }
     ],
     "event_window": {
-      "from": "2026-12-01",
+      "from": "2026-12-02",
       "to": "2026-12-28",
-      "push_events": 41
+      "push_events": 40
     },
     "last_push": {
       "repo": "React-Practice",
